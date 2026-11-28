@@ -1,0 +1,157 @@
+/* General page design */
+/* General page design */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5ECD5;
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #626F47;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #A4B465;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #3E482D;
+    margin: 0 0 15px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 8px 0;
+    color: #3E482D;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* Background music button */
+.music-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#music-button {
+    background-color: #626F47;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 16px;
+}
+
+#music-button:hover {
+    background-color: #A4B465;
+    color: #3E482D;
+}
+
+/* Animal grid */
+.animals-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Animal cards */
+.animal-card {
+    background-color: #FFFCF5;
+    color: #626F47;
+    border: 2px solid #A4B465;
+    border-radius: 20px;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/* Adjust the dog image position */
+#dog img {
+    object-position: center top;
+}
+
+.animal-card h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+/* Keyboard instructions */
+.animal-card p {
+    background-color: #F0BB78;
+    color: #3E482D;
+    border-radius: 20px;
+    padding: 8px;
+    margin: 10px 25px 5px;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.animal-card:hover {
+    background-color: #F5ECD5;
+    border-color: #626F47;
+}
+
+/* Active animal */
+.animal-card.active {
+    background-color: #A4B465;
+    border-color: #626F47;
+    color: #3E482D;
+}
+
+/* Footer */
+footer {
+    background-color: #626F47;
+    color: #F5ECD5;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .animals-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .animals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
